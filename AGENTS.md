@@ -88,3 +88,4 @@ there.
 | Doc | Read it before |
 |-----|----------------|
 | `product.md` | Changing what the example API is for: its place in a new user's first steps. |
+| `releasing.md` | Changing how the API deploys (a merge to `master` is a production deploy today). |
