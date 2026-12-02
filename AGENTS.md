@@ -14,8 +14,8 @@ every push to `master` deploys there. A change to a response shape reaches every
 those flows as soon as it is merged.
 
 Its place in the product (a new user tries the example flows on a real call before
-building an API of their own) is in `CONTEXT.md` of the workspace repo
-(`jamhooks/workspace`; `../CONTEXT.md` when this repo is cloned there).
+building an API of their own) is in `agent-docs/product.md` of the workspace repo
+(`jamhooks/workspace`; `../agent-docs/product.md` when this repo is cloned there).
 
 ## Commands
 
@@ -77,3 +77,14 @@ Never deploy by hand from a branch.
   proposes the bumps.
 - Default branch is `master`. Commit only when asked; ask before pushing, tagging or
   releasing.
+
+## Agent docs
+
+This repo needs nothing beyond this file, so it has no `agent-docs/` folder; its
+contract with the app's example flows is above. What it shares with other repos lives in
+the workspace repo (`jamhooks/workspace`), at `../agent-docs/` when this repo is cloned
+there.
+
+| Doc | Read it before |
+|-----|----------------|
+| `product.md` | Changing what the example API is for: its place in a new user's first steps. |
