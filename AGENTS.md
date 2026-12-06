@@ -38,6 +38,8 @@ in the background and stop it when done.
 | `test/index.test.js` | One test per behaviour a flow relies on |
 | `wrangler.jsonc` | Worker name, compatibility date, the `example.jamhooks.com` route, logs off |
 | `.github/workflows/ci.yml` | Tests and bundle on pull requests and `master` (no deploy) |
+| `.github/workflows/security.yml` | CodeQL (the Worker and the workflows; findings in the Security tab) and a Trivy scan of every file for secrets, on pull requests, `master` and weekly |
+| `.github/SECURITY.md` | How to report a vulnerability (security@jamhooks.com) |
 
 ## The contract with the app's example flows
 
